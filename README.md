@@ -1,6 +1,9 @@
-# Nabil Fikry Khaidar
-
-**UI/UX Designer & Software Engineer** · Information Systems student · Indonesia
+<a href="https://github.com/Nabilfikry">
+  <picture>
+    <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/Nabilfikry/Nabilfikry/main/assets/hero-m.svg">
+    <img src="https://raw.githubusercontent.com/Nabilfikry/Nabilfikry/main/assets/hero.svg" width="100%" alt="Nabil Fikry Khaidar, UI/UX Designer and Software Engineer. Information Systems student, Indonesia.">
+  </picture>
+</a>
 
 I design and build web applications, from system analysis and interface design to full-stack development.
 
@@ -8,21 +11,35 @@ I design and build web applications, from system analysis and interface design t
 
 ## Selected projects
 
-**[Resora](https://resora.telkomdormitory.com)** (team project, lead contributor)<br>
-Dormitory and senior resident management system for Telkom University. Source code is private.<br>
-`Next.js` `TypeScript` `Express` `PostgreSQL`
+<a href="https://resora.telkomdormitory.com">
+  <picture>
+    <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/Nabilfikry/Nabilfikry/main/assets/resora-m.svg">
+    <img src="https://raw.githubusercontent.com/Nabilfikry/Nabilfikry/main/assets/resora.svg" width="100%" alt="Resora: dormitory and senior resident management system for Telkom University. Team project, lead contributor.">
+  </picture>
+</a>
 
-**[KONEKSA](https://github.com/TUBES-PPL-KELOMPOK-F-SI4809/koneksa-platform)** (team project, lead contributor)<br>
-Collaboration platform connecting small businesses, industry partners, and local government in Bandung.<br>
-`Laravel` `React` `TypeScript` `MySQL`
+<a href="https://github.com/TUBES-PPL-KELOMPOK-F-SI4809/koneksa-platform">
+  <picture>
+    <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/Nabilfikry/Nabilfikry/main/assets/koneksa-m.svg">
+    <img src="https://raw.githubusercontent.com/Nabilfikry/Nabilfikry/main/assets/koneksa.svg" width="100%" alt="KONEKSA: collaboration platform connecting small businesses, industry partners, and local government in Bandung. Team project, lead contributor.">
+  </picture>
+</a>
 
-**[Kamus UI](https://kamus-ui.navysaas.my.id)** ([source](https://github.com/Nabilfikry/kamus-ui), co-built)<br>
-Bilingual UI/UX and frontend dictionary: describe what you saw, learn its name, and try it live.<br>
-`Next.js` `TypeScript` `MDX`
+<a href="https://kamus-ui.navysaas.my.id">
+  <picture>
+    <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/Nabilfikry/Nabilfikry/main/assets/kamus-ui-m.svg">
+    <img src="https://raw.githubusercontent.com/Nabilfikry/Nabilfikry/main/assets/kamus-ui.svg" width="100%" alt="Kamus UI: bilingual UI/UX and frontend dictionary. Co-built.">
+  </picture>
+</a>
 
-**[Logistics Data Warehouse](https://github.com/Nabilfikry/datawarehouse-project-dwbi)** (coursework)<br>
-Data warehouse and delivery KPI analysis covering 65,752 supply chain orders.<br>
-`PostgreSQL` `Pentaho` `Python` `Looker Studio`
+<a href="https://github.com/Nabilfikry/datawarehouse-project-dwbi">
+  <picture>
+    <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/Nabilfikry/Nabilfikry/main/assets/warehouse-m.svg">
+    <img src="https://raw.githubusercontent.com/Nabilfikry/Nabilfikry/main/assets/warehouse.svg" width="100%" alt="Logistics Data Warehouse: delivery KPI analysis of 65,752 supply chain orders. Coursework.">
+  </picture>
+</a>
+
+Kamus UI source code: [Nabilfikry/kamus-ui](https://github.com/Nabilfikry/kamus-ui).
 
 ## Tools
 
